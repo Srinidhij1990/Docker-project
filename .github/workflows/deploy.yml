@@ -12,5 +12,4 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: docker build -t docker-project/react-test -f Dockerfile.dev .
-      - run: docker run -e CI=true docker-project/react-test
-
+      - run: docker run -e CI=true docker-project/react-test npm test
